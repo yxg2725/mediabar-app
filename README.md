@@ -37,11 +37,10 @@
 
 ## 界面预览
 
-<!-- 强烈建议：在 GitHub 网页编辑 README.md 时，直接把 2~4 张「声影吧」手机实机截图拖进编辑框，GitHub 会自动生成图片链接，最能向爱发电审核证明真实创作 -->
+<img width="260"  alt="首页" src="https://github.com/user-attachments/assets/f45327af-1585-4440-b947-a95fb6142771" />
+<img width="260"  alt="影视" src="https://github.com/user-attachments/assets/4345cabf-7b6a-44b9-ae51-5e4563b138f5" />
+<img width="260" alt="本地媒体" src="https://github.com/user-attachments/assets/3ac782e4-4315-412d-8917-d3e19182bd0b" />
 
-*（在此处拖入 2~3 张声影吧的 App 截图，如：首页、播放器、媒体库或深色模式效果）*
-
----
 
 ## 更新日志
 
